@@ -1,0 +1,9 @@
+{
+  "name": "living-stack-handoff",
+  "version": "1.0.0",
+  "description": "Save and resume a coding task using a project handoff with verified state, open work, and the next concrete action.",
+  "author": { "name": "Steel Lantern" },
+  "homepage": "https://livingstack.steellantern.com/free.html",
+  "repository": "https://github.com/equinoxaifinance-rgb/living-stack-marketplace",
+  "keywords": ["coding", "handoff", "checkpoints"]
+}

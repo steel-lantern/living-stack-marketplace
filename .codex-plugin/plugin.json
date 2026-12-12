@@ -1,0 +1,28 @@
+{
+  "name": "living-stack-handoff",
+  "version": "1.0.0",
+  "description": "Save and resume a coding task with a project handoff.",
+  "author": { "name": "Steel Lantern" },
+  "homepage": "https://livingstack.steellantern.com/free.html",
+  "repository": "https://github.com/equinoxaifinance-rgb/living-stack-marketplace",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Living Stack Handoff",
+    "shortDescription": "Save and resume coding tasks",
+    "longDescription": "Create or resume an evidence-based coding handoff. Capture the intended outcome, verified changes, failed checks, open work and next action. Works with a Markdown file or directly in the conversation. The Living Stack desktop editions are installed separately.",
+    "developerName": "Steel Lantern",
+    "category": "Developer Tools",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://livingstack.steellantern.com/free.html",
+    "supportURL": "https://livingstack.steellantern.com/support.html",
+    "privacyPolicyURL": "https://livingstack.steellantern.com/privacy.html",
+    "termsOfServiceURL": "https://livingstack.steellantern.com/terms.html",
+    "defaultPrompt": [
+      "Write a handoff for this coding task.",
+      "Resume from my project handoff."
+    ],
+    "brandColor": "#7C3AED",
+    "composerIcon": "./assets/living-stack-icon.png",
+    "logo": "./assets/living-stack-icon.png"
+  }
+}
