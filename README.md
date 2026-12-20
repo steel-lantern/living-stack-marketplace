@@ -4,9 +4,9 @@ Save a coding task’s current state, then pick it up in another session without
 
 ## The Living Stack desktop editions
 
-- [Living Stack Free](https://livingstack.steellantern.com/free.html) recalls the 300 newest local notes for one agent, Claude Code or Codex.
-- [Complete Local](https://livingstack.steellantern.com/team.html) is $19 once and supports both coding agents with access to the full local note history.
+- [Living Stack Free 1.0.1](https://livingstack.steellantern.com/free) recalls the 300 newest local notes for one agent, Claude Code or Codex.
+- [Complete Local 1.0.0](https://livingstack.steellantern.com/team) is $19 once and supports both coding agents with access to the full local note history.
 
 The desktop editions are installed separately from Steel Lantern’s official site. The handoff skill also works on its own.
 
-[Support](https://livingstack.steellantern.com/support.html) · [Privacy](https://livingstack.steellantern.com/privacy.html) · [Terms](https://livingstack.steellantern.com/terms.html)
+[Support](https://livingstack.steellantern.com/support) · [Privacy](https://livingstack.steellantern.com/privacy) · [Terms](https://livingstack.steellantern.com/terms)

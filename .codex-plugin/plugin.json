@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "description": "Save and resume a coding task with a project handoff.",
   "author": { "name": "Steel Lantern" },
-  "homepage": "https://livingstack.steellantern.com/free.html",
-  "repository": "https://github.com/equinoxaifinance-rgb/living-stack-marketplace",
+  "homepage": "https://livingstack.steellantern.com/free",
+  "repository": "https://github.com/steel-lantern/living-stack-marketplace",
   "skills": "./skills/",
   "interface": {
     "displayName": "Living Stack Handoff",
@@ -13,10 +13,10 @@
     "developerName": "Steel Lantern",
     "category": "Developer Tools",
     "capabilities": ["Read", "Write"],
-    "websiteURL": "https://livingstack.steellantern.com/free.html",
-    "supportURL": "https://livingstack.steellantern.com/support.html",
-    "privacyPolicyURL": "https://livingstack.steellantern.com/privacy.html",
-    "termsOfServiceURL": "https://livingstack.steellantern.com/terms.html",
+    "websiteURL": "https://livingstack.steellantern.com/free",
+    "supportURL": "https://livingstack.steellantern.com/support",
+    "privacyPolicyURL": "https://livingstack.steellantern.com/privacy",
+    "termsOfServiceURL": "https://livingstack.steellantern.com/terms",
     "defaultPrompt": [
       "Write a handoff for this coding task.",
       "Resume from my project handoff."
