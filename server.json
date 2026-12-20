@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.steel-lantern/living-stack-commerce",
+  "title": "Living Stack by Steel Lantern",
+  "description": "Check Complete Local offers and prepare checkout. Find Living Stack Free on the website.",
+  "version": "1.0.0",
+  "websiteUrl": "https://livingstack.steellantern.com/start",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://checkout.steellantern.com/mcp"
+    }
+  ]
+}
