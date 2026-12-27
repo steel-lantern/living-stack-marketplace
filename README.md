@@ -4,7 +4,7 @@ Save a coding task’s current state, then pick it up in another session without
 
 ## The Living Stack desktop editions
 
-- [Living Stack Free](https://livingstack.steellantern.com/free): memory for one AI, Claude Code or Codex. Your newest 300 messages, and the answers.
+- [Living Stack Free](https://livingstack.steellantern.com/free) is memory for one AI, Claude Code or Codex. Your newest 300 messages, and the answers.
 - [Complete Local](https://livingstack.steellantern.com/team), $19 once: Claude Code and Codex, one memory. Everything you both said.
 - [What it is and how to set it up](living-stack/README.md)
 
